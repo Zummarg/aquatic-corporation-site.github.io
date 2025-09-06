@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aquatic Corporation · Весёлые мобильные игры</title>
+  <meta name="description" content="Aquatic Corporation — мы создаём добрые и весёлые мобильные игры, которые дарят улыбки каждый день." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aquatic Corporation · Весёлые мобильные игры" />
+  <meta property="og:description" content="Мы создаём добрые и весёлые мобильные игры, которые дарят улыбки каждый день." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="Game_Icon_purple.png" />
+
+  <!-- Favicon (положите логотип рядом с этим файлом) -->
+  <link rel="icon" href="Game_Icon_purple.png" />
+
+  <style>
+    :root{
+      --bg-1:#3d1cff;
+      --bg-2:#7b2cff;
+      --card:#0b0422;
+      --text:#ffffff;
+      --muted:#d6ccff;
+      --accent:#ffd83a;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 90% -10%, #8a5bff33 0%, transparent 60%),
+        radial-gradient(1000px 800px at 0% 100%, #4a1fff55 0%, transparent 60%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2));
+    }
+
+    /* Layout */
+    .container{max-width:1100px; margin:0 auto; padding:0 20px}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter:saturate(160%) blur(10px);
+      background:linear-gradient(180deg, #180a42aa, #180a4200);
+      border-bottom:1px solid #ffffff1a;
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+    }
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text)}
+    .brand img{width:44px; height:44px; border-radius:12px; box-shadow:0 6px 18px #00000055}
+    .brand span{font-weight:700; letter-spacing:.3px}
+    .nav a.link{
+      color:var(--muted); text-decoration:none; margin-left:18px; font-size:14px
+    }
+    .nav a.link:hover{color:#fff}
+
+    /* Hero */
+    .hero{
+      display:grid; grid-template-columns:1.2fr 1fr; gap:28px; align-items:center;
+      padding:80px 0 36px;
+    }
+    .hero h1{
+      font-size:clamp(32px, 6vw, 56px); line-height:1.05; margin:0 0 14px;
+      letter-spacing: .2px;
+      text-shadow:0 6px 24px #00000055;
+    }
+    .hero p{
+      margin:0 0 26px; color:var(--muted); font-size:18px; line-height:1.6
+    }
+    .cta{
+      display:flex; gap:14px; flex-wrap:wrap; align-items:center
+    }
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:14px 18px; border-radius:14px; font-weight:700; letter-spacing:.2px;
+      color:#1b1238; background:linear-gradient(180deg, #ffe56b, #ffc83d); border:none;
+      box-shadow:0 10px 24px #00000055, inset 0 1px 0 #fff5b3;
+      text-decoration:none
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .btn:active{transform:translateY(0)}
+    .note{color:#fff; opacity:.85; font-size:13px}
+
+    .logo-card{
+      justify-self:center;
+      width:min(420px, 90%);
+      background:#ffffff10; border:1px solid #ffffff1f; border-radius:28px; padding:22px;
+      box-shadow: 0 20px 60px #00000066, inset 0 1px 0 #ffffff33;
+      transform:rotate(-2deg);
+    }
+    .logo-card img{width:100%; height:auto; display:block; border-radius:22px}
+
+    /* Features */
+    .features{padding:40px 0 70px}
+    .grid{
+      display:grid; gap:18px; grid-template-columns:repeat(3, 1fr)
+    }
+    .card{
+      background:linear-gradient(180deg, #1a0d43cc, #120837cc);
+      border:1px solid #ffffff1a; border-radius:20px; padding:20px;
+      box-shadow:0 14px 34px #00000066, inset 0 1px #ffffff22
+    }
+    .card h3{margin:0 0 8px; font-size:18px}
+    .card p{margin:0; color:#d9d0ff; font-size:15px; line-height:1.55}
+    .badge{
+      display:inline-block; font-size:12px; color:#1b1238; background:var(--accent);
+      padding:6px 10px; border-radius:999px; font-weight:800; letter-spacing:.3px; margin-bottom:10px
+    }
+
+    /* Footer */
+    footer{
+      border-top:1px solid #ffffff1a;
+      background:#0f0730cc; padding:24px 0; color:var(--muted); font-size:14px
+    }
+    footer a{color:#fff; text-decoration:none}
+    footer a:hover{text-decoration:underline}
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr; text-align:center}
+      .logo-card{transform:none}
+      .cta{justify-content:center}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <img src="Game_Icon_purple.png" alt="Aquatic Corporation логотип">
+        <span>Aquatic Corporation</span>
+      </a>
+      <nav>
+        <a class="link" href="#about">О нас</a>
+        <a class="link" href="#features">Особенности</a>
+        <a class="link" href="#links">Документы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <div>
+        <h1>Игры, которые<br>заставляют улыбаться</h1>
+        <p>
+          Мы — <strong>Aquatic Corporation</strong>. Наша миссия — создавать лёгкие, яркие и
+          по‑доброму смешные мобильные игры, к которым хочется возвращаться каждый день.
+          Без токсичности и стресса — только позитив, юмор и забота о игроке.
+        </p>
+        <div class="cta">
+          <!-- Замените # на реальную ссылку Google Play -->
+          <a class="btn" href="#" aria-label="Скачать в Google Play">
+            <!-- простая иконка-стрелка -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h12M13 6l6 6-6 6" stroke="#1b1238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Скачать в Google Play
+          </a>
+          <span class="note">Готовимся к релизу. Ссылка будет активна при запуске.</span>
+        </div>
+      </div>
+
+      <div class="logo-card" aria-hidden="true">
+        <img src="Game_Icon_purple.png" alt="Логотип игры Aquatic Corporation">
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="grid">
+        <article class="card">
+          <div class="badge">Дружелюбный мир</div>
+          <h3>Добрый визуальный стиль</h3>
+          <p>Тёплые цвета, мягкие формы и милые персонажи — мы делаем родной и уютный мир, куда приятно вернуться после долгого дня.</p>
+        </article>
+        <article class="card">
+          <div class="badge">Играй легко</div>
+          <h3>Мини‑сессии в 1–3 минуты</h3>
+          <p>Идеально для очереди, транспорта или перерыва. Быстрый старт, понятные правила и моментальная радость от прогресса.</p>
+        </article>
+        <article class="card">
+          <div class="badge">Забота</div>
+          <h3>Честно и прозрачно</h3>
+          <p>Уважение к игрокам — наш главный принцип: бережная монетизация, опции отключения уведомлений и понятная политика приватности.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="links" class="features" aria-labelledby="docs-title">
+      <h2 id="docs-title" style="margin:0 0 14px;">Документы и ссылки</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 style="margin-top:0;">Privacy Policy</h3>
+          <p>Описывает, какие данные собираются в наших играх и как мы их используем.</p>
+          <p><a href="https://zummarg.github.io/aquatic-corporation.github.io/" target="_blank" rel="noopener">Читать политику конфиденциальности</a></p>
+        </article>
+        <article class="card">
+          <h3 style="margin-top:0;">Account Deletion Instructions</h3>
+          <p>Пошаговое руководство по удалению учётной записи и данных пользователя.</p>
+          <p><a href="https://zummarg.github.io/Airsmile-Account-Deletion-Instructions/" target="_blank" rel="noopener">Инструкция по удалению аккаунта</a></p>
+        </article>
+        <article class="card">
+          <h3 style="margin-top:0;">Связаться с нами</h3>
+          <p>Есть идея или отзыв? Напишите нам: <a href="mailto:hello@aquatic.corp">hello@aquatic.corp</a></p>
+          <p class="note">Почтовый адрес можно заменить на корпоративный.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+      <div>© <span id="year"></span> Aquatic Corporation</div>
+      <div>
+        <a href="https://zummarg.github.io/aquatic-corporation.github.io/" target="_blank" rel="noopener">Privacy Policy</a> ·
+        <a href="https://zummarg.github.io/Airsmile-Account-Deletion-Instructions/" target="_blank" rel="noopener">Account Deletion Instructions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Текущий год в футере
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
